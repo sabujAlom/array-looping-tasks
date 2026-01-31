@@ -1,12 +1,12 @@
-/* Tasks -1
-Write a JavaScript code to reverse the array colors without using the reverse method.
+// Tasks -1
+// Write a JavaScript code to reverse the array colors without using the reverse method.
 
-Input: const colors = ['red', 'blue', 'green', 'yellow', 'orange']
+// Input: const colors = ['red', 'blue', 'green', 'yellow', 'orange']
 
-Output:
+// Output:
 
-['orange', 'yellow', 'green', 'blue', 'red']
-*/
+// ['orange', 'yellow', 'green', 'blue', 'red']
+
 
 const colors = ['red', 'blue', 'green', 'yellow', 'orange'];
 // console.log(colors);
@@ -15,7 +15,7 @@ let colorsreverse =[];
 for(let i = colors.length - 1; i >= 0; i--){
     colorsreverse.push(colors[i]);
 }
-console.log(colorsreverse);
+// console.log(colorsreverse);
 
 
 
@@ -45,6 +45,20 @@ Output:
     }
 
   }
-  console.log(evennumbers);
+  // console.log(evennumbers);
+
+
+
+  //secking odd numbers
+  const num = [ 21, 45, 12, 70, 75, 11, 16, 49]
+  let oddnum = [];
+  for(let i = 0; i < num.length; i++){
+    if(num[i] % 2 !==0){
+      oddnum.push(num[i]);
+    }
+    
+    
+  }
+  console.log(oddnum);
 
   
